@@ -1,0 +1,15 @@
+# Go build artifacts
+/bin/
+/dist/
+/wallet
+/wallet.exe
+*.exe
+*.test
+*.out
+coverage.*
+*.prof
+
+# Local environment files
+.env
+.env.*
+!.env.example
